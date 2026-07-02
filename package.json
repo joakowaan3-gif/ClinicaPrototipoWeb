@@ -1,0 +1,9 @@
+{
+  "name": "prototipo-clinica",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prototipo de landing page para clínica listo para desplegar en Render",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Prototipo de web para clínica con diseño premium, animaciones de scroll y enfoque en conversión."
+    />
+    <title>Clínica Vida Integral | Prototipo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div id="scroll-progress"></div>
+
+    <header class="header" id="header">
+      <div class="header__top">
+        <div class="container header__top-inner">
+          <span>Atención integral · [Tu ciudad]</span>
+          <a href="tel:[tu-telefono]">[Tu teléfono]</a>
+          <a href="mailto:[tu-correo]">[Tu correo]</a>
+        </div>
+      </div>
+      <div class="header__main">
+        <div class="container header__inner">
+          <a href="#inicio" class="header__logo">
+            <div class="logo-mark"></div>
+            <div class="logo-text">
+              <span class="logo-name">Clínica Vida Integral</span>
+              <span class="logo-sub">Prototipo premium</span>
+            </div>
+          </a>
+          <nav class="nav" id="nav">
+            <ul class="nav__list">
+              <li><a href="#inicio" class="nav__link">Inicio</a></li>
+              <li><a href="#nosotros" class="nav__link">Nosotros</a></li>
+              <li><a href="#servicios" class="nav__link">Servicios</a></li>
+              <li><a href="#equipo" class="nav__link">Equipo</a></li>
+              <li><a href="#contacto" class="nav__link">Contacto</a></li>
+              <li><a href="#contacto" class="nav__link nav__link--cta">Pedir cita</a></li>
+            </ul>
+          </nav>
+          <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero__background"></div>
+        <div class="hero__overlay"></div>
+        <div class="container hero__content">
+          <p class="hero__eyebrow fade-up">Diseño profesional · listo para vender</p>
+          <h1 class="hero__title fade-up">
+            Atención médica<br />
+            <em>cercana, moderna y confiable</em>
+          </h1>
+          <p class="hero__subtitle fade-up">
+            Un prototipo de landing page para clínica, pensado para captar clientes con una experiencia premium, clara y fácil de personalizar.
+          </p>
+          <div class="hero__actions fade-up">
+            <a href="#contacto" class="btn btn--primary">Solicitar información</a>
+            <a href="#servicios" class="btn btn--ghost">Ver servicios</a>
+          </div>
+          <div class="hero__card fade-up">
+            <div class="card-pill">Atención personalizada</div>
+            <p>Ideal para mostrar especialidades, horarios, equipo y procesos de reserva.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="benefits" data-parallax="-0.04">
+        <div class="container benefits__grid">
+          <article class="benefit-card fade-scale">
+            <div class="benefit-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 21s-6-4.35-6-10a4 4 0 0 1 7-2.45A4 4 0 0 1 18 11c0 5.65-6 10-6 10Z"/>
+              </svg>
+            </div>
+            <h3>Atención humana</h3>
+            <p>Una propuesta cercana que transmite confianza desde el primer vistazo.</p>
+          </article>
+          <article class="benefit-card fade-scale">
+            <div class="benefit-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M7 18V9m5 9V5m5 13v-7"/>
+              </svg>
+            </div>
+            <h3>Diseño premium</h3>
+            <p>Secciones bien organizadas, tipografías cuidadas y animaciones suaves.</p>
+          </article>
+          <article class="benefit-card fade-scale">
+            <div class="benefit-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M5 12h14M12 5v14"/>
+              </svg>
+            </div>
+            <h3>Listo para personalizar</h3>
+            <p>Sustituye textos, datos y servicios con tus propios contenidos en minutos.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="nosotros">
+        <div class="container about__grid">
+          <div class="about__visual fade-left">
+            <div class="about__placeholder">
+              <span>Espacio para foto de la clínica o del equipo</span>
+            </div>
+            <div class="about__stats">
+              <div class="stat-item">
+                <span class="stat-number" data-target="10" data-suffix="+">0+</span>
+                <span class="stat-label">Especialidades</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" data-target="24" data-suffix="/7">0/7</span>
+                <span class="stat-label">Reserva digital</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" data-target="4.9" data-decimal="true">0.0</span>
+                <span class="stat-label">Valoración</span>
+              </div>
+            </div>
+          </div>
+          <div class="about__text fade-right">
+            <p class="section-eyebrow">Sobre la propuesta</p>
+            <h2 class="section-title">Una web que transmite <em>confianza desde el primer scroll</em></h2>
+            <p>
+              Este prototipo está pensado para clínicas que quieren ofrecer una imagen sólida, moderna y cercana. Incluye un recorrido claro desde la presentación inicial hasta la conversión por contacto o agendamiento.
+            </p>
+            <p>
+              Puedes reemplazar los textos por la identidad real de tu cliente: nombre, especialidades, horarios, teléfono, dirección, equipo y mensajes de valor.
+            </p>
+            <div class="about__list">
+              <div>• Diseño adaptable a móvil y escritorio</div>
+              <div>• Secciones pensadas para venta y credibilidad</div>
+              <div>• Animaciones suaves y efecto de parallax</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="services" id="servicios">
+        <div class="container">
+          <div class="section-header fade-up">
+            <p class="section-eyebrow">Servicios</p>
+            <h2 class="section-title">Especialidades que puedes <em>mostrar fácilmente</em></h2>
+            <p class="section-desc">Aquí puedes reemplazar el contenido por los servicios reales del cliente y adaptarlos a su tono comercial.</p>
+          </div>
+          <div class="services__grid">
+            <article class="service-card fade-scale">
+              <h3>Consulta general</h3>
+              <p>Valoración inicial, orientación médica y seguimiento personalizado.</p>
+            </article>
+            <article class="service-card fade-scale">
+              <h3>Pediatría</h3>
+              <p>Atención integral para niños y familias, con enfoque preventivo.</p>
+            </article>
+            <article class="service-card fade-scale">
+              <h3>Dermatología</h3>
+              <p>Diagnóstico y tratamiento de afecciones de la piel y el cabello.</p>
+            </article>
+            <article class="service-card fade-scale">
+              <h3>Odontología</h3>
+              <p>Rehabilitación, estética y cuidado preventivo para toda la familia.</p>
+            </article>
+            <article class="service-card fade-scale">
+              <h3>Psicología</h3>
+              <p>Acompañamiento profesional para bienestar emocional y salud mental.</p>
+            </article>
+            <article class="service-card fade-scale">
+              <h3>Nutrición</h3>
+              <p>Planes y seguimiento nutricional adaptados a cada necesidad.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="team" id="equipo">
+        <div class="container">
+          <div class="section-header fade-up">
+            <p class="section-eyebrow">Equipo</p>
+            <h2 class="section-title">Un espacio para destacar <em>a tu equipo</em></h2>
+            <p class="section-desc">Muestra el talento humano de la clínica con una vista más cercana y profesional.</p>
+          </div>
+          <div class="team__grid">
+            <article class="team-card fade-scale">
+              <div class="team-avatar">DR</div>
+              <h3>Dr. [Nombre]</h3>
+              <p>Especialidad principal</p>
+            </article>
+            <article class="team-card fade-scale">
+              <div class="team-avatar">EN</div>
+              <h3>Enf. [Nombre]</h3>
+              <p>Especialidad o rol</p>
+            </article>
+            <article class="team-card fade-scale">
+              <div class="team-avatar">PS</div>
+              <h3>Ps. [Nombre]</h3>
+              <p>Especialidad o rol</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contacto">
+        <div class="container contact__grid">
+          <div class="contact__info fade-left">
+            <p class="section-eyebrow">Contacto</p>
+            <h2 class="section-title">Tu próximo cliente debe poder <em>encontrarte rápido</em></h2>
+            <p>
+              Completa los datos de contacto y deja un formulario simple para captar leads o reservas.
+            </p>
+            <ul class="contact__list">
+              <li><strong>Teléfono:</strong> [Tu teléfono]</li>
+              <li><strong>Email:</strong> [Tu correo]</li>
+              <li><strong>Dirección:</strong> [Tu dirección]</li>
+              <li><strong>Horario:</strong> [Tu horario]</li>
+            </ul>
+          </div>
+          <form class="contact__form fade-right" id="contactForm">
+            <label>
+              Nombre
+              <input type="text" id="nombre" placeholder="Tu nombre" required />
+            </label>
+            <label>
+              Teléfono
+              <input type="tel" id="telefono" placeholder="Tu teléfono" required />
+            </label>
+            <label>
+              Especialidad de interés
+              <select id="especialidad">
+                <option value="">Selecciona una</option>
+                <option>Consulta general</option>
+                <option>Pediatría</option>
+                <option>Dermatología</option>
+                <option>Psicología</option>
+              </select>
+            </label>
+            <label>
+              Mensaje
+              <textarea id="mensaje" rows="4" placeholder="Cuéntanos qué necesitas"></textarea>
+            </label>
+            <button class="btn btn--primary btn--full" type="submit">Enviar consulta</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>© <span id="year"></span> Clínica Vida Integral. Prototipo para presentación comercial.</p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
